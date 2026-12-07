@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+	<AssemblyName>ArgonTaskManager</AssemblyName>
+	<RootNamespace>ArgonTaskManager</RootNamespace>
+	<Title>ArgonTaskManager — версия 1.1</Title>
+	<Product>ArgonTaskManager (version 1.1)</Product>
+	<Description>ArgonTaskManager — удобное настольное приложение для планирования повседневных задач, управления приоритетами и отслеживания выполнения дел. Разработано на C# с использованием Avalonia UI в фирменном стиле Argon.</Description>
+	<Company>ArgonTeam</Company>
+	<Authors>ArgonTeam</Authors>
+	<Copyright>© 2026 ArgonControl Team. Все права защищены!</Copyright>
+	<Version>1.1.0</Version>
+	<AssemblyVersion>1.1.0.0</AssemblyVersion>
+	<FileVersion>1.1.0.0</FileVersion>
+	<ApplicationIcon>Assets\ArgonTaskManager.ico</ApplicationIcon>
+    <AvaloniaUseCompiledBindingsByDefault>false</AvaloniaUseCompiledBindingsByDefault>
+  </PropertyGroup>
+
+  <PropertyGroup>
+	<!-- Целевая платформа -->
+	<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+	<!-- Встраивание .NET Runtime -->
+	<SelfContained>true</SelfContained>
+	<!-- Объединение зависимостей в один EXE -->
+	<PublishSingleFile>true</PublishSingleFile>
+	<!-- Встраивание нативных библиотек -->
+	<IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+	<!-- Создание полноценного EXE -->
+	<UseAppHost>true</UseAppHost>
+	<!-- Не удалять код, используемый через Reflection -->
+	<PublishTrimmed>false</PublishTrimmed>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="11.3.23" />
+    <PackageReference Include="Avalonia.Desktop" Version="11.3.23" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.23" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AvaloniaResource Include="Assets\Fonts\*.ttf" />
+    <AvaloniaResource Include="Assets\Fonts\*.otf" />
+  </ItemGroup>
+</Project>
